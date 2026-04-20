@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+Mission 1
+</head>
+<body>
+<h1>Titanic Data Summary</h1>
+<nav>
+  <ul class="nav-menu">
+    <li class="nav-item"><a href="#">Home</a></li>
+    <li class="nav-item"><a href="#">About</a></li>
+    <li class="nav-item"><a href="#">Services</a></li>
+    <li class="nav-item"><a href="#">Contact</a></li>
+  </ul>
+</nav>
+.content-wrapper {
+  display: flex;          /* Activates Flexbox layout */
+  flex-direction: row;   /* Ensures children stay in a horizontal line */
+  gap: 20px;             /* Sets a uniform 20px gap between all cards */
+  padding: 20px;         /* Optional: padding inside the wrapper */
+  
+  /* Allows cards to wrap to the next line if the screen is too narrow */
+  flex-wrap: wrap;       
+  
+  /* Centers the cards horizontally within the wrapper */
+  justify-content: center; 
+}
+
+.card {
+  /* This ensures cards grow/shrink but start at a base width */
+  flex: 1 1 300px;       
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 15px;
+}
+</body>
+</html>
